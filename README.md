@@ -5,7 +5,7 @@
 
 <p>I build premium, futuristic web products that combine polished interfaces, reliable backend systems, and practical AI.</p>
 
-<a href="https://portfolio-alpha-smoky-clh4lsatpt.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://umairirshad.dev"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/umair-irshad-463834292/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
@@ -29,19 +29,7 @@
 
 A full-stack portfolio built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, MySQL, Better Auth, Motion, and a custom content system.
 
-[View live portfolio →](https://portfolio-alpha-smoky-clh4lsatpt.vercel.app)
-
-### 🔌 Integrations
-
-A public JavaScript repository for integration-focused work.
-
-[View repository →](https://github.com/Umair098x/integrations)
-
-### 📚 API Documentation
-
-Contributions to a public API documentation project.
-
-[View repository →](https://github.com/jorgecastro-ai/jorge-api-doc)
+[View live portfolio →](https://umairirshad.dev)
 
 ## GitHub Activity
 
@@ -54,7 +42,7 @@ Contributions to a public API documentation project.
 
 I'm always interested in thoughtful products, ambitious ideas, and meaningful collaborations.
 
-- [Portfolio](https://portfolio-alpha-smoky-clh4lsatpt.vercel.app)
+- [Portfolio](https://umairirshad.dev)
 - [LinkedIn](https://www.linkedin.com/in/umair-irshad-463834292/)
 
 <div align="center">
