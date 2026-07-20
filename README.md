@@ -34,8 +34,8 @@ A full-stack portfolio built with Next.js 16, React 19, TypeScript, Tailwind CSS
 ## GitHub Activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Umair098x&show_icons=true&theme=tokyonight&hide_border=true" alt="Umair's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Umair098x&layout=compact&theme=tokyonight&hide_border=true" alt="Umair's most used languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Umair098x&theme=tokyonight" alt="Umair's GitHub stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Umair098x&theme=tokyonight" alt="Umair's most used languages" />
 </div>
 
 ## Let's Connect
