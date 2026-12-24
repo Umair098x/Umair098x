@@ -1,50 +1,21 @@
-<div align="center">
+# Umair Irshad
 
-<h1>Hi, I'm Umair Irshad 👋</h1>
-<h3>Full-Stack Developer • AI Engineer • Digital Experience Builder</h3>
+**Full-stack developer** working with Next.js, React, Node.js and MySQL.
 
-<p>I build premium, futuristic web products that combine polished interfaces, reliable backend systems, and practical AI.</p>
+I build web applications end to end: interface, API, database and deployment.
 
-<a href="https://umairirshad.dev"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/umair-irshad-463834292/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+[LinkedIn](https://www.linkedin.com/in/umair-irshad-463834292/)
 
-</div>
+### Selected work
 
-## About Me
+| Project | What it does | Built with |
+|---|---|---|
+| [Inventory & billing system](https://inventry-client-xi.vercel.app) | Stock, sales, client accounts, payments and invoices | React, Express, MySQL |
+| Shopify app | Connects a store to a SaaS platform | Remix, TypeScript, Polaris |
+| WordPress plugin | White-label plugin with a build tool for branded versions | PHP, Node.js |
 
-- 🚀 Building modern full-stack products with Next.js, React, TypeScript, Node.js, and MySQL
-- 🤖 Exploring practical AI experiences and intelligent product workflows
-- 🎨 Focused on motion, accessibility, performance, and premium dark-mode interfaces
-- 🧩 Comfortable across frontend architecture, APIs, authentication, databases, and deployment
+### Tools
 
-## Tech Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,nodejs,tailwind,mysql,git,github,vercel" alt="Next.js, React, TypeScript, JavaScript, Node.js, Tailwind CSS, MySQL, Git, GitHub, and Vercel" />
-</p>
-
-## Featured Work
-
-### 🌐 Developer Portfolio
-
-A full-stack portfolio built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, MySQL, Better Auth, Motion, and a custom content system.
-
-[View live portfolio →](https://umairirshad.dev)
-
-## GitHub Activity
-
-<div align="center">
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Umair098x&theme=tokyonight" alt="Umair's GitHub stats" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Umair098x&theme=tokyonight" alt="Umair's most used languages" />
-</div>
-
-## Let's Connect
-
-I'm always interested in thoughtful products, ambitious ideas, and meaningful collaborations.
-
-- [Portfolio](https://umairirshad.dev)
-- [LinkedIn](https://www.linkedin.com/in/umair-irshad-463834292/)
-
-<div align="center">
-<sub>Designing the future, one carefully crafted experience at a time.</sub>
-</div>
+**Frontend:** Next.js, React, TypeScript, Tailwind CSS
+**Backend:** Node.js, Express, PHP, MySQL
+**Platforms:** Shopify, WordPress, Docker, Vercel
