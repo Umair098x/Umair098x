@@ -1,4 +1,4 @@
-<p><a href="https://umairirshad.dev"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/banner-phone-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/banner-still.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/banner-phone.svg"><img src="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/banner.svg" width="100%" alt="Umair Irshad, freelance software engineer. I build AI chatbots, MCP servers, web scrapers and automation."></picture></a></p>
+<p><a href="https://umairirshad.dev"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/banner-phone-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/banner-still.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/banner-phone.svg"><img src="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/banner.svg" width="100%" alt="Umair Irshad, freelance full-stack developer. I build AI chatbots, MCP servers, web scrapers and automation."></picture></a></p>
 
 <p>
   <a href="https://umairirshad.dev/contact"><img src="https://raw.githubusercontent.com/Umair098x/Umair098x/main/assets/button-contact.svg" height="36" alt="Contact me"></a>
@@ -8,7 +8,7 @@
 
 ## About
 
-I connect ChatGPT and Claude to the tools a company already uses, collect data from websites, and automate work that teams still do by hand. I also build complete web apps, from the database to launch.
+I'm a freelance full-stack developer focused on AI. I connect ChatGPT and Claude to the tools a company already uses, collect data from websites, and automate work that teams still do by hand. I also build complete web apps: the interface, the API, the database and the launch.
 
 - **Now:** billing, the MCP server and new integrations at Nolldiff, an accounting platform
 - **Work with:** businesses, agencies and in-house teams
